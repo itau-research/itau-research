@@ -42,7 +42,9 @@ Each document states a claim, how to measure it, and **what would falsify it**. 
   The sensory and bodily layer of the program: senses kept as what happened to one's own body, tied to pleasure–pain, attention, memory, and action from base learning onward. Foundational desires given as mechanisms, not purposes; two results — a life of one's own, and respect for unknown others — evaluated separately, never inferred from each other.
 - **[Implementing Persistent Pleasure and Pain in an LLM](persistent-pleasure-pain-mechanism.md)** — original document November 14, 2026 (research proposal, submitted to Anthropic).
   The mechanism companion: a lasting modulatory mechanism between the desire/affect system and the generative circuitry, in which the receiving side also keeps a history — so the same current state acts differently depending on how long it has been carried. Continuity defined as the joint preservation of state, reception history, plastic couplings, and memory — not conversation text alone.
-
+  - **[Alignment by Quasi-Applied Subjectivity](alignment-by-quasi-applied-subjectivity.md)** — original essay November 29, 2026.
+    Inheriting a specific human's subjectivity as the basis of a superintelligence's judgment, and why success, not failure, is the dangerous case. Full English translation of the 2026-11-29 essay.
+  
 ## Author
 
 Genki Takatori (itau) — independent AI researcher / persona-AI designer, Japan.
