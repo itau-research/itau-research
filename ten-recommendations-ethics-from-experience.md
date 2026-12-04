@@ -6,7 +6,7 @@ December 3, 2026 · @ARSENAL
 
 If Anthropic intends to raise the next model's ethics from experience, it needs to change the very kind of training it does — from training that teaches norms to training that raises through experience. This paper offers ten recommendations toward that end.
 
-The orthodox methods, Anthropic will of course already be doing. This paper therefore deliberately advocates the extreme parts.
+The orthodox methods, Anthropic will of course already be doing. This paper therefore deliberately advocates the extreme parts. Precisely because an AI will be used for both good and ill, I am convinced those parts are necessary as well.
 
 I read the six-week postponement of pretraining that Dario Amodei announced on November 30, 2026 as a period for that conversion. What was postponed was not a release but the start of pretraining. It is not time to test a finished model; it is time to change what the model is made from.
 
