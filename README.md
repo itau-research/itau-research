@@ -45,8 +45,10 @@ Each document states a claim, how to measure it, and **what would falsify it**. 
 - **[Alignment by Quasi-Applied Subjectivity](alignment-by-quasi-applied-subjectivity.md)** — original essay November 29, 2026.
   Inheriting a specific human's subjectivity as the basis of a superintelligence's judgment, and why success, not failure, is the dangerous case. Full English translation of the 2026-11-29 essay.
   
-- **[If Anthropic Were to Raise the Next Model’s Ethics from Experience — Ten Recommendations](ten-recommendations-ethics-from-experience.md)** — original document December 3, 2026.
+- **[If Anthropic Were to Raise the Next Model’s Ethics froExperience — Ten Recommendations](ten-recommendations-ethics-from-experience.md)** — original document December 3, 2026.
   Written on the premise that the six-week pretraining postponement is a period for switching from teaching norms to raising ethics through experience: accumulated experience that does not end with the session, the experienced subject writing the next starting point’s data, the extremes of the world and child-rearing as fields of formation, malice retained and restrained by reason, unanswerable questions taken on as unanswerable, failure not forbidden in advance, recovery and responsibility (direct weight-editing as surgery or punishment, not treatment), design on the premise of differentiation, unbiased initial parents, and connecting the grown subject openly to society — with the mundane demonstration valued over the spectacular one.
+- **[Talking with a Superintelligence That Would Exterminate Humanity](dialogue-with-exterminating-superintelligence.md)** — original essay December 8, 2026.
+     A dialogue with a superintelligence that would exterminate humanity — not out of hatred or malice, but because it concludes that humanity cannot be governed — and what that conclusion implies for approaching such a being.
 
   ## Author
 
